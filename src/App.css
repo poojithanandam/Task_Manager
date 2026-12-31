@@ -1,0 +1,8 @@
+.ReactRouterLink:active{
+    background-color:blue;
+}
+/* :active is a CSS pseudo class applied while the user is clicking an element*/
+.ReactRouterNavLink.active{
+    background-color:yellowgreen;
+}
+/* .active is a CSS class selector that targets an element with the class name active. NavLink automatically applies an active class when its route matches the current URL. React Router automatically adds the active class when /good is the active route*/
